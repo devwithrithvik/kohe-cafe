@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kohe Cafe Hyderabad | Coffee, Comfort & Conversations</title>
+    <meta name="description" content="A cozy escape in Hyderabad for coffee lovers and creative minds. Experience premium coffee, artisan pastries, and a warm atmosphere." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <!-- Navigation -->
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">KOHE</div>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a href="#reservation" class="btn btn-primary nav-cta">Book a Table</a>
+          <button class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <h1 class="reveal-text">Experience Coffee, <br>Comfort & Conversations</h1>
+          <p class="reveal-up">A cozy escape in Hyderabad for coffee lovers and creative minds</p>
+          <div class="hero-btns reveal-up">
+            <a href="#menu" class="btn btn-primary">View Menu</a>
+            <a href="#contact" class="btn btn-outline">Visit Us</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- About Section -->
+      <section id="about" class="section about">
+        <div class="container grid-2">
+          <div class="about-image reveal-left">
+            <img src="/images/gallery-2.png" alt="Cozy reading nook at Kohe Cafe" />
+          </div>
+          <div class="about-text reveal-right">
+            <span class="subtitle">Our Story</span>
+            <h2>The Art of Slow Living</h2>
+            <p>Kohe Cafe was born from a simple desire: to create a sanctuary where time slows down. In the heart of bustling Hyderabad, we've carved out a space where the aroma of freshly roasted beans meets the warmth of genuine connection.</p>
+            <p>Every corner is designed for comfort, every cup is brewed with precision, and every guest is welcomed as part of our community.</p>
+            <a href="#gallery" class="btn-text">Explore our space &rarr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Drinks -->
+      <section id="menu" class="section featured">
+        <div class="container">
+          <div class="section-header">
+            <span class="subtitle">Curated Collection</span>
+            <h2>Featured Specialties</h2>
+          </div>
+          <div class="drinks-grid">
+            <div class="drink-card reveal-up">
+              <div class="drink-img">
+                <img src="/images/latte.png" alt="Signature Kohe Latte" />
+              </div>
+              <div class="drink-info">
+                <h3>Signature Kohe Latte</h3>
+                <p>Smooth, velvety micro-foam over our signature house blend espresso.</p>
+                <span class="price">₹280</span>
+              </div>
+            </div>
+            <div class="drink-card reveal-up" style="transition-delay: 0.1s;">
+              <div class="drink-img">
+                <img src="/images/cold-brew.png" alt="Artisan Cold Brew" />
+              </div>
+              <div class="drink-info">
+                <h3>Artisan Cold Brew</h3>
+                <p>18-hour steep, served over crystal clear ice with a hint of citrus.</p>
+                <span class="price">₹320</span>
+              </div>
+            </div>
+            <div class="drink-card reveal-up" style="transition-delay: 0.2s;">
+              <div class="drink-img">
+                <img src="/images/pastry.png" alt="Almond Croissant" />
+              </div>
+              <div class="drink-info">
+                <h3>Almond Croissant</h3>
+                <p>Flaky, buttery layers with premium almond frangipane filling.</p>
+                <span class="price">₹240</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Instagram Gallery -->
+      <section id="gallery" class="section gallery">
+        <div class="container">
+          <div class="section-header">
+            <span class="subtitle">Follow Us @KoheCafeHyd</span>
+            <h2>Captured Moments</h2>
+          </div>
+          <div class="instagram-grid">
+            <div class="gallery-item reveal-up">
+              <img src="/images/gallery-1.png" alt="Gallery image 1" />
+            </div>
+            <div class="gallery-item reveal-up">
+              <img src="/images/hero.png" alt="Gallery image 2" />
+            </div>
+            <div class="gallery-item reveal-up">
+              <img src="/images/gallery-2.png" alt="Gallery image 3" />
+            </div>
+            <div class="gallery-item reveal-up">
+              <img src="/images/latte.png" alt="Gallery image 4" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section reviews">
+        <div class="container">
+          <div class="section-header">
+            <span class="subtitle">Community Love</span>
+            <h2>What Our Guests Say</h2>
+          </div>
+          <div class="reviews-slider">
+            <div class="review-card reveal-up">
+              <div class="stars">★★★★★</div>
+              <p>"The most aesthetic cafe in Hyderabad. The lighting is perfect for working, and the coffee is actually specialty grade. A must-visit!"</p>
+              <div class="reviewer">
+                <div class="reviewer-info">
+                  <h4>Ananya Rao</h4>
+                  <span>Architect</span>
+                </div>
+              </div>
+            </div>
+            <div class="review-card reveal-up" style="transition-delay: 0.1s;">
+              <div class="stars">★★★★★</div>
+              <p>"Finally a place that understands the balance between vibe and quality. Their cold brew is easily the best in the city."</p>
+              <div class="reviewer">
+                <div class="reviewer-info">
+                  <h4>Rahul Sharma</h4>
+                  <span>Product Designer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location & Contact -->
+      <section id="contact" class="section contact">
+        <div class="container grid-2">
+          <div class="contact-info reveal-left">
+            <span class="subtitle">Visit Us</span>
+            <h2>Find Your Spot</h2>
+            <div class="info-item">
+              <p><strong>Location:</strong><br>Plot 42, Jubilee Hills Road No. 36,<br>Hyderabad, Telangana 500033</p>
+            </div>
+            <div class="info-item">
+              <p><strong>Hours:</strong><br>Mon - Sun: 8:00 AM - 11:00 PM</p>
+            </div>
+            <div class="info-item">
+              <p><strong>Contact:</strong><br>+91 98765 43210<br>hello@kohecafe.com</p>
+            </div>
+          </div>
+          <div class="contact-form-container reveal-right" id="reservation">
+            <div class="glass-card">
+              <h3>Table Reservation</h3>
+              <form class="contact-form">
+                <input type="text" placeholder="Name" required />
+                <input type="email" placeholder="Email" required />
+                <div class="form-row">
+                  <input type="date" required />
+                  <input type="time" required />
+                </div>
+                <button type="submit" class="btn btn-primary w-full">Request Reservation</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer-bottom">
+            <p>&copy; 2026 Kohe Cafe Hyderabad. Crafted with love.</p>
+            <div class="social-links">
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+              <a href="#">Facebook</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
